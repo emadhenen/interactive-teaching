@@ -135,3 +135,19 @@ header .board3 p{color:#1b2330}
 .stq .opts button{text-align:start}
 .stq .fb{font-weight:400;font-size:.9375rem;margin:8px 0 0}
 .stscore{font:700 1.125rem "Noto Kufi Arabic",sans-serif;color:var(--red)}
+:root{--ill-bg:light-dark(#e9f1fa,#1b2a40)}
+svg.ill{display:block;width:100%;height:auto}
+.st svg.ill{margin-bottom:10px;border-radius:12px}
+figure.sm svg.ill{max-width:460px}
+figure.ic{float:inline-end;width:min(230px,42%);margin:4px 0 12px;margin-inline-start:20px}
+section h3{clear:both}
+.selftest,.figs,.stages,.scroll,.cc4{clear:both}
+li.ill-li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start;list-style:none;margin-inline-start:-1.4em;padding:12px 0;border-bottom:1px solid var(--line)}
+@media(max-width:560px){li.ill-li{grid-template-columns:minmax(0,1fr)}li.ill-li svg{max-width:260px}figure.ic{float:none;width:100%;max-width:300px;margin-inline-start:0}}
+.cc4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:10px 0 22px}
+.cc4 figure{margin:0}.cc4 figcaption{text-align:center;font-weight:600;font-size:1rem;color:var(--ink)}
+@media(max-width:700px){.cc4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.zs svg.ill{float:inline-end;width:min(180px,38%);margin:0 0 8px;margin-inline-start:16px}
+.steps>li{overflow:hidden}
+figure.xs{max-width:240px}
+.zs h3{clear:none}
