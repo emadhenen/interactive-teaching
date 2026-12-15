@@ -1,4 +1,17 @@
 {
+const QZ=window.QZ||{},T=window.T;
+document.querySelectorAll('.selftest').forEach(box=>{
+ const qs=QZ[box.dataset.s]||[],wrap=box.querySelector('.stq'),sc=box.querySelector('.stscore');
+ let got=0,done=0;
+ function upd(){sc.textContent=done?T.st(got,done,qs.length):''}
+ function render(){got=0;done=0;wrap.innerHTML='';qs.forEach((q,qi)=>{const d=document.createElement('div');d.className='qq';const p=document.createElement('p');p.className='qt';p.textContent=(qi+1)+'. '+q[0];const o=document.createElement('div');o.className='opts';const fb=document.createElement('div');fb.className='fb';fb.setAttribute('aria-live','polite');
+  const ord=[...q[1].keys()].sort(()=>Math.random()-.5);const btn={};ord.forEach(i=>{const t=q[1][i];const b=document.createElement('button');btn[i]=b;b.type='button';b.textContent=t;b.onclick=()=>{if(d.dataset.a)return;d.dataset.a=1;done++;btn[q[2]].classList.add('ok');if(i===q[2]){got++;fb.textContent='✓ '+q[3]}else{b.classList.add('no');fb.textContent='✗ '+q[3]}upd()};o.append(b)});
+  d.append(p,o,fb);wrap.append(d)});upd()}
+ box.querySelector('.streset').onclick=render;render();
+});
+}
+
+{
 const ST=window.ST,T=window.T;
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const ck=store.get(T.ckKey)||{};

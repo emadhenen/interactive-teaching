@@ -114,6 +114,24 @@ html{font-size:calc(100% * var(--fz,1))}
 .callout{background:var(--blue);color:#fff;border-radius:14px;padding:18px 22px;margin:18px 0}
 .callout a{color:#fff;font-weight:600}
 header .board3 p{color:#1b2330}
-.stairs div{overflow-wrap:anywhere;hyphens:auto}
+:root[lang=en] .stairs div{overflow-wrap:anywhere;hyphens:auto}
 :root[lang=en] .stairs div{font-size:.75rem}
 @media(max-width:820px){:root[lang=en] .stairs div{font-size:.625rem}}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px;margin:18px 0 22px}
+.pyr .lv{width:max(var(--w),280px);max-width:100%;color:#fff;border-radius:10px;padding:10px 16px;text-align:center;display:flex;flex-direction:column;gap:2px}
+.pyr .lv b{font:700 1.0625rem "Noto Kufi Arabic",sans-serif}
+.pyr .lv span{font-size:.9375rem;line-height:1.5}
+.pyr .lv small{font-size:.8125rem;line-height:1.5;opacity:.92}
+.pyr .lv em{font-style:normal;font-weight:600}
+.pyr .tag{font-weight:600;font-size:.9375rem;padding:2px 12px;border-radius:999px}
+.pyr .hots{color:var(--red)}.pyr .lots{color:light-dark(#1d4f8f,#8fb6e6)}
+@media(max-width:600px){.pyr .lv{width:100%}}
+.selftest{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px);margin-top:28px}
+.selftest>h3{margin:0 0 12px;color:var(--red)}
+.stq .qq{padding:12px 0;border-top:1px solid var(--line)}
+.stq .qq:first-child{border-top:0}
+.stq p.qt{font-weight:600;margin:0 0 10px}
+.stq .opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.stq .opts button{text-align:start}
+.stq .fb{font-weight:400;font-size:.9375rem;margin:8px 0 0}
+.stscore{font:700 1.125rem "Noto Kufi Arabic",sans-serif;color:var(--red)}
